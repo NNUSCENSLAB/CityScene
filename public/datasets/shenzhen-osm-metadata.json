@@ -1,0 +1,27 @@
+{
+  "id": "shenzhen-osm",
+  "name": "深圳市福田—罗湖片区公开要素",
+  "crs": "EPSG:4326",
+  "bounds": [
+    114.02,
+    22.5,
+    114.18,
+    22.63
+  ],
+  "source": "© OpenStreetMap contributors",
+  "sourceUrl": "https://www.openstreetmap.org/copyright",
+  "license": "ODbL 1.0",
+  "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "snapshot": "2026-12-12T06:46:19Z",
+  "retrievedAt": "2026-12-12T06:47:28.413135+00:00",
+  "features": 10680,
+  "counts": {
+    "river": 314,
+    "water": 851,
+    "roads": 6603,
+    "wood": 2191,
+    "grass": 721
+  },
+  "query": "[out:json][timeout:45];(way[\"waterway\"~\"river|stream\"](22.5,114.02,22.63,114.18);way[\"natural\"=\"water\"](22.5,114.02,22.63,114.18);way[\"waterway\"=\"riverbank\"](22.5,114.02,22.63,114.18);way[\"highway\"~\"^(primary|secondary|tertiary|residential)$\"](22.5,114.02,22.63,114.18);way[\"natural\"=\"wood\"](22.5,114.02,22.63,114.18);way[\"landuse\"~\"^(forest|grass|meadow)$\"](22.5,114.02,22.63,114.18);way[\"leisure\"=\"park\"](22.5,114.02,22.63,114.18);node[\"natural\"=\"tree\"](22.5,114.02,22.63,114.18););out body geom;",
+  "processing": "OSM 几何按片区裁切、8e-6 度简化；冲突与水深、水宽、高程等参数为演示设定，不代表原始数据错误或实测高程。"
+}

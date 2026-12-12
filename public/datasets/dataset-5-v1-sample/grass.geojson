@@ -1,0 +1,45 @@
+{
+  "type": "FeatureCollection",
+  "name": "grass.geojson",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "EPSG:4490"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "coverage": 0.85
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              118.74,
+              32.02
+            ],
+            [
+              118.77,
+              32.02
+            ],
+            [
+              118.77,
+              32.05
+            ],
+            [
+              118.74,
+              32.05
+            ],
+            [
+              118.74,
+              32.02
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

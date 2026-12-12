@@ -1,0 +1,305 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "width": 35,
+        "sourceId": "688565300",
+        "parameterOrigin": "演示采样参数，非实测"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1400810364161,
+          22.506466890648884
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "width": 36,
+        "sourceId": "703347741",
+        "parameterOrigin": "演示采样参数，非实测"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.05615010738106,
+          22.50456829281146
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "width": 37,
+        "sourceId": "303586358",
+        "parameterOrigin": "演示采样参数，非实测"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.10404285161574,
+          22.559174992840543
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "width": 38,
+        "sourceId": "623890625",
+        "parameterOrigin": "演示采样参数，非实测"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.09539711669521,
+          22.5349146857105
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "width": 35,
+        "sourceId": "1374170322",
+        "parameterOrigin": "演示采样参数，非实测"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.14442446424438,
+          22.558199660761552
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "width": 36,
+        "sourceId": "244099920",
+        "parameterOrigin": "演示采样参数，非实测"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.11194448873646,
+          22.560542568112922
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "width": 37,
+        "sourceId": "189532765",
+        "parameterOrigin": "演示采样参数，非实测"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.17726372744006,
+          22.513156038668164
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "width": 38,
+        "sourceId": "1374170321",
+        "parameterOrigin": "演示采样参数，非实测"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.15061113995169,
+          22.618817294729652
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "width": 35,
+        "sourceId": "688702165",
+        "parameterOrigin": "演示采样参数，非实测"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.15976719219964,
+          22.539184819407435
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "width": 36,
+        "sourceId": "447880865",
+        "parameterOrigin": "演示采样参数，非实测"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.15278083958769,
+          22.52938289822089
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "width": 37,
+        "sourceId": "620566158",
+        "parameterOrigin": "演示采样参数，非实测"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1610696693569,
+          22.561859446872536
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "width": 38,
+        "sourceId": "189532800",
+        "parameterOrigin": "演示采样参数，非实测"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.16573027738207,
+          22.50783561470253
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "width": 35,
+        "sourceId": "147463961",
+        "parameterOrigin": "演示采样参数，非实测"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1176136021594,
+          22.508954507539663
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "width": 36,
+        "sourceId": "51191745",
+        "parameterOrigin": "演示采样参数，非实测"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.17471253595038,
+          22.609403332767773
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "width": 37,
+        "sourceId": "545246927",
+        "parameterOrigin": "演示采样参数，非实测"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.03964115094051,
+          22.516065192132743
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "width": 38,
+        "sourceId": "274152769",
+        "parameterOrigin": "演示采样参数，非实测"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.11535972567333,
+          22.613743402597166
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "width": 35,
+        "sourceId": "772157951",
+        "parameterOrigin": "演示采样参数，非实测"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.11008094247329,
+          22.50866610783241
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "width": 36,
+        "sourceId": "111708336",
+        "parameterOrigin": "演示采样参数，非实测"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.17666860797443,
+          22.55991581311369
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "width": 37,
+        "sourceId": "703347744",
+        "parameterOrigin": "演示采样参数，非实测"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.07582021797803,
+          22.52330034258623
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "width": 38,
+        "sourceId": "447922087",
+        "parameterOrigin": "演示采样参数，非实测"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.16351805582315,
+          22.52809768740007
+        ]
+      }
+    }
+  ]
+}

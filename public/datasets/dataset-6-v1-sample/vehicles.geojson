@@ -1,0 +1,36 @@
+{
+  "type": "FeatureCollection",
+  "name": "vehicles.geojson",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "EPSG:4490"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "flow_per_hour": 720,
+        "speed_kmh": 35
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            118.72,
+            32.01
+          ],
+          [
+            118.76,
+            32.02
+          ],
+          [
+            118.79,
+            32.04
+          ]
+        ]
+      }
+    }
+  ]
+}

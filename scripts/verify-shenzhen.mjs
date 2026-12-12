@@ -1,0 +1,45 @@
+import assert from 'node:assert/strict'
+import {mkdir,readFile,writeFile} from 'node:fs/promises'
+const {chromium}=await import(process.env.CITYSCENE_PLAYWRIGHT??'file:///C:/Users/danruo/AppData/Local/Temp/cityscene-ui-check/node_modules/playwright/index.mjs')
+const base=process.env.CITYSCENE_URL??'http://127.0.0.1:5173/'
+const output='artifacts/shenzhen-review';await mkdir(output,{recursive:true})
+const browser=await chromium.launch({channel:'chrome',headless:true}),ctx=await browser.newContext({viewport:{width:1440,height:900},acceptDownloads:true}),page=await ctx.newPage()
+page.setDefaultTimeout(45000)
+const errors=[];page.on('pageerror',e=>errors.push(e.message))
+const button=name=>page.getByRole('button',{name,exact:true})
+const db=()=>page.evaluate(()=>JSON.parse(localStorage.getItem('cityscene.tasks.v1')))
+const visit=path=>page.goto(`${base}#${path}`)
+try {
+ await visit('/build/tasks');await page.locator('.task-list-page').waitFor();await button('新建任务').click()
+ await page.getByRole('radio',{name:'导入工作流',exact:true}).locator('..').click()
+ const downloadPromise=page.waitForEvent('download');await button('下载示例配置').click();await(await downloadPromise).saveAs(`${output}/shenzhen-workflow.json`)
+ const workflow=JSON.parse(await readFile(`${output}/shenzhen-workflow.json`,'utf8'));assert.ok(workflow.task.name.startsWith('深圳市'));assert.equal(workflow.scene.sampleDataset,'shenzhen-osm')
+ await page.locator('.workflow-import input[type=file]').setInputFiles(`${output}/shenzhen-workflow.json`);await button('导入并创建').click();await page.locator('.task-workflow-page').waitFor()
+ let task=(await db()).tasks.find(t=>t.name===workflow.task.name);assert.ok(task)
+ const openNode=async id=>{await button('适应全部节点').click();await page.locator(`.vue-flow__node[data-id=${id}]`).click();await page.locator('.workflow-node-drawer').waitFor()}
+ await openNode('river');await page.getByRole('radio',{name:'地图预览',exact:true}).locator('..').click();await page.locator('.configuration-map[data-map-ready=true]').waitFor()
+ await page.screenshot({path:`${output}/01-river-configuration.png`});await button('关闭').click()
+ await button('启动构建').click();await page.waitForFunction(id=>JSON.parse(localStorage.getItem('cityscene.tasks.v1')).tasks.find(t=>t.id===id)?.runs.at(-1)?.status==='执行成功',task.id)
+ task=(await db()).tasks.find(t=>t.id===task.id);const runId=task.currentRunId
+ await openNode('conflicts');await button('前往冲突消解').click();await button('执行检测').waitFor();await button('执行检测').click();await button('检测完成').waitFor()
+ await page.locator('.conflict-object-button').first().click();await page.locator('.conflict-map[data-ready=true]').waitFor()
+ const detection=(await db()).conflicts.detections.find(d=>d.source.taskId===task.id);assert.equal(detection.dataSource.id,'shenzhen-osm');assert.ok(detection.objects.every(o=>o.dataOrigin.includes('公开')))
+ await page.screenshot({path:`${output}/02-detection.png`});await button('检测完成').click();await button('前往冲突处理').click();await button('执行消解').click()
+ await page.waitForFunction(id=>JSON.parse(localStorage.getItem('cityscene.tasks.v1')).conflicts.resolutions.find(r=>r.detectionId===id)?.status==='已完成',detection.id)
+ await button('确定').last().click();await page.locator('.arco-modal-mask').waitFor({state:'hidden'})
+ await page.screenshot({path:`${output}/03-resolution.png`});await button('前往成果确认').click();await button('确认保存版本').click();await page.getByText('版本已保存',{exact:true}).waitFor()
+ await visit(`/build/tasks/${task.id}/workflow?view=runs&runId=${runId}`);await page.locator('.workflow-canvas').waitFor();await button('适应全部节点').click();await page.locator('.vue-flow__node[data-id=visualization]').click()
+ await page.locator('.visualization-page[data-rendered=true]').waitFor()
+ const text=await page.locator('.map-dataset-context').innerText();assert.ok(text.includes('深圳公开数据演示'));assert.ok(text.includes('地形文件未接入'))
+ assert.equal(await page.locator('.map-layer-item').count(),7)
+ assert.equal(await page.locator('.map-status').count(),0)
+ await page.screenshot({path:`${output}/04-dataset.png`})
+ await page.reload();await page.locator('.visualization-page[data-rendered=true]').waitFor();assert.equal(await page.locator('.map-layer-item').count(),7)
+ await page.setViewportSize({width:1366,height:768});await page.screenshot({path:`${output}/05-dataset-1366.png`})
+ assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth===innerWidth))
+ const saved=(await db()).tasks.find(t=>t.id===task.id);assert.equal(saved.versions.length,1);assert.equal(saved.versions[0].conflict,'已消解')
+ assert.deepEqual(errors,[])
+ await writeFile(`${output}/review.json`,JSON.stringify({taskId:task.id,template:workflow.task.name,source:detection.dataSource,conflicts:detection.objects.length,version:saved.versions[0].id,layers:7,errors},null,2))
+ console.log('PASS Shenzhen template download/import, configuration map, generation, conflict resolution, confirmation and version visualization')
+}catch(error){await page.screenshot({path:`${output}/failure.png`});await writeFile(`${output}/failure.json`,JSON.stringify({message:error.message,url:page.url(),body:await page.locator('body').innerText(),errors},null,2));throw error}
+finally{await browser.close()}

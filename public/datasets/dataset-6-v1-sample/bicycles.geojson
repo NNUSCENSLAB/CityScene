@@ -1,0 +1,36 @@
+{
+  "type": "FeatureCollection",
+  "name": "bicycles.geojson",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "EPSG:4490"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "flow_per_hour": 260,
+        "speed_kmh": 15
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            118.721,
+            32.011
+          ],
+          [
+            118.761,
+            32.021
+          ],
+          [
+            118.791,
+            32.041
+          ]
+        ]
+      }
+    }
+  ]
+}

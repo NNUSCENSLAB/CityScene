@@ -1,0 +1,40 @@
+{
+  "type": "FeatureCollection",
+  "name": "trees.geojson",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "EPSG:4490"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "species": "樟树",
+        "height_m": 8.5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.75,
+          32.03
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "species": "银杏",
+        "height_m": 11
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.76,
+          32.04
+        ]
+      }
+    }
+  ]
+}

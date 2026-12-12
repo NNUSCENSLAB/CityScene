@@ -1,0 +1,17 @@
+{
+  "name": "南京秦淮河—钟山片区基础要素",
+  "crs": "EPSG:4326",
+  "bounds": [
+    118.71,
+    31.99,
+    118.9,
+    32.13
+  ],
+  "source": "© OpenStreetMap contributors",
+  "license": "ODbL 1.0",
+  "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "sourceUrl": "https://www.openstreetmap.org/copyright",
+  "snapshot": "2026-12-11T13:58:36Z",
+  "features": 915,
+  "processing": "按范围裁切，几何简化容差 0.000015 度；冲突为独立场景构造，不代表原始数据存在错误。"
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "package": "dataset-5-v1-sample.zip",
+    "url": "/datasets/dataset-5-v1-sample/trees.geojson",
+    "element": "trees",
+    "sha256": "2eb60c5da3c5d8b0940bd3225b3ad9464d363f8b8c0546d1d70a68cf8988fbc0"
+  },
+  {
+    "package": "dataset-5-v1-sample.zip",
+    "url": "/datasets/dataset-5-v1-sample/grass.geojson",
+    "element": "grass",
+    "sha256": "2c85b0cf68d95c69ebacdffb080f71e9bbcea00a73e8d11450506da81d856e2d"
+  },
+  {
+    "package": "dataset-6-v1-sample.zip",
+    "url": "/datasets/dataset-6-v1-sample/vehicles.geojson",
+    "element": "vehicles",
+    "sha256": "680241f3b76df1d2c9a25c325d983b38f74566682dd7687e8a85bd0e2cc39b04"
+  },
+  {
+    "package": "dataset-6-v1-sample.zip",
+    "url": "/datasets/dataset-6-v1-sample/bicycles.geojson",
+    "element": "bicycles",
+    "sha256": "a73b1b6294cf93a17e6522494d00034d638c9b933fcc5ae7209e0012f7a1ff48"
+  }
+]

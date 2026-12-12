@@ -1,0 +1,51 @@
+[
+  {
+    "package": "shenzhen-demo-v1",
+    "url": "/datasets/shenzhen-demo-v1/river.geojson",
+    "element": "river",
+    "sha256": "17bc9cb3e6e09a2d428a5df66cee9e7b2d54c4058055d7888c0db1af8f2615f1",
+    "features": 60
+  },
+  {
+    "package": "shenzhen-demo-v1",
+    "url": "/datasets/shenzhen-demo-v1/lake.geojson",
+    "element": "lake",
+    "sha256": "a3e00ac9bbfe6ea79815767d372c66b0fa82e440b07711d07dd6871d723fd70b",
+    "features": 35
+  },
+  {
+    "package": "shenzhen-demo-v1",
+    "url": "/datasets/shenzhen-demo-v1/trees.geojson",
+    "element": "trees",
+    "sha256": "65d95690a0807790a1cef361b1458df6d2eeea2686b66440bc84a2a5018bf5b9",
+    "features": 60
+  },
+  {
+    "package": "shenzhen-demo-v1",
+    "url": "/datasets/shenzhen-demo-v1/grass.geojson",
+    "element": "grass",
+    "sha256": "12a44d99c13d017903dd093c2a19eb8f40138ee0e9ae2646860d3a0743fcbf7c",
+    "features": 40
+  },
+  {
+    "package": "shenzhen-demo-v1",
+    "url": "/datasets/shenzhen-demo-v1/population.geojson",
+    "element": "population",
+    "sha256": "dbdde9a4ad0944ade6f211256f74950452c1a90f826b23e10e12c71c7b4ad73d",
+    "features": 40
+  },
+  {
+    "package": "shenzhen-demo-v1",
+    "url": "/datasets/shenzhen-demo-v1/vehicles.geojson",
+    "element": "vehicles",
+    "sha256": "ad3a26149675be90c4d812b0178deaefed1935412ab2fc84542d216cd588a77f",
+    "features": 70
+  },
+  {
+    "package": "shenzhen-demo-v1",
+    "url": "/datasets/shenzhen-demo-v1/bicycles.geojson",
+    "element": "bicycles",
+    "sha256": "ad3a26149675be90c4d812b0178deaefed1935412ab2fc84542d216cd588a77f",
+    "features": 70
+  }
+]

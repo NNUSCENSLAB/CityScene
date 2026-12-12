@@ -1,0 +1,54 @@
+[
+  {
+    "taskId": "task-005",
+    "datasetId": "dataset-5",
+    "versionNumber": 1,
+    "signature": "{\"name\":\"栖霞植被数据更新\",\"region\":\"南京市\",\"boundary\":\"118.6,31.9,119.0,32.2\",\"crs\":\"EPSG:4490\",\"period\":\"2026\",\"resolution\":10,\"targets\":[\"grass\",\"trees\"],\"components\":[\"grass\",\"trees\"],\"dependencyVersion\":2,\"configs\":[[\"grass\",\"grass-standard\",\"\",10,{\"schemaVersion\":2,\"element\":\"grass\",\"serviceId\":\"grass-standard\",\"parameters\":{\"precision\":10},\"settings\":{\"kind\":\"generic\",\"name\":\"草地生成\",\"constraints\":{\"type\":\"FeatureCollection\",\"features\":[]},\"density\":1,\"seed\":42}}],[\"river\",\"river-standard\",\"node:terrain\",10,{\"schemaVersion\":2,\"element\":\"river\",\"serviceId\":\"river-standard\",\"parameters\":{\"precision\":10},\"settings\":{\"kind\":\"river\",\"name\":\"河道约束生成\",\"centerline\":{\"type\":\"FeatureCollection\",\"features\":[{\"type\":\"Feature\",\"properties\":{},\"geometry\":{\"type\":\"LineString\",\"coordinates\":[[118.66,32.14],[118.74,32.08],[118.82,32.02],[118.94,31.96]]}}]},\"widthSamples\":{\"type\":\"FeatureCollection\",\"features\":[{\"type\":\"Feature\",\"properties\":{\"width\":35},\"geometry\":{\"type\":\"Point\",\"coordinates\":[118.74,32.08]}},{\"type\":\"Feature\",\"properties\":{\"width\":48},\"geometry\":{\"type\":\"Point\",\"coordinates\":[118.82,32.02]}}]},\"depthSamples\":{\"type\":\"FeatureCollection\",\"features\":[{\"type\":\"Feature\",\"properties\":{\"depth\":3.5},\"geometry\":{\"type\":\"Point\",\"coordinates\":[118.74,32.08]}},{\"type\":\"Feature\",\"properties\":{\"depth\":5},\"geometry\":{\"type\":\"Point\",\"coordinates\":[118.82,32.02]}}]},\"smoothing\":0.5,\"seed\":42}}],[\"terrain\",\"terrain-standard\",\"\",10,{\"schemaVersion\":2,\"element\":\"terrain\",\"serviceId\":\"terrain-standard\",\"parameters\":{\"precision\":10},\"settings\":{\"kind\":\"terrain\",\"base\":{\"name\":\"特征草图地形\",\"minimumElevation\":0,\"maximumElevation\":300},\"sketch\":{\"type\":\"FeatureCollection\",\"features\":[{\"type\":\"Feature\",\"properties\":{\"kind\":\"ridge\",\"elevation\":240},\"geometry\":{\"type\":\"LineString\",\"coordinates\":[[118.66,31.96],[118.73,32.05],[118.83,32.12],[118.94,32.15]]}},{\"type\":\"Feature\",\"properties\":{\"kind\":\"valley\",\"elevation\":40},\"geometry\":{\"type\":\"LineString\",\"coordinates\":[[118.65,32.12],[118.74,32.08],[118.82,32.02],[118.95,31.96]]}}]},\"diffusion\":{\"model\":\"terrain-sketch-diffusion-v1\",\"steps\":50,\"guidance\":7.5,\"seed\":42,\"sampler\":\"DDIM\"}}}],[\"trees\",\"trees-standard\",\"\",10,{\"schemaVersion\":2,\"element\":\"trees\",\"serviceId\":\"trees-standard\",\"parameters\":{\"precision\":10},\"settings\":{\"kind\":\"generic\",\"name\":\"树木生成\",\"constraints\":{\"type\":\"FeatureCollection\",\"features\":[]},\"density\":1,\"seed\":42}}]],\"conflict\":\"未检测\",\"quality\":\"未评估\",\"reports\":{}}",
+    "url": "/datasets/dataset-5-v1-sample.zip",
+    "filename": "dataset-5-v1-sample.zip",
+    "bytes": 1099,
+    "sha256": "35d1f1d94e594d92ed39903c651fd432523fe28d5bba312d25aa07693ee93c51",
+    "files": [
+      {
+        "element": "trees",
+        "filename": "trees.geojson",
+        "format": "GeoJSON",
+        "bytes": 655,
+        "features": 2
+      },
+      {
+        "element": "grass",
+        "filename": "grass.geojson",
+        "format": "GeoJSON",
+        "bytes": 730,
+        "features": 1
+      }
+    ]
+  },
+  {
+    "taskId": "task-006",
+    "datasetId": "dataset-6",
+    "versionNumber": 1,
+    "signature": "{\"name\":\"滨江交通数据更新\",\"region\":\"南京市\",\"boundary\":\"118.6,31.9,119.0,32.2\",\"crs\":\"EPSG:4490\",\"period\":\"2026\",\"resolution\":10,\"targets\":[\"bicycles\",\"vehicles\"],\"components\":[\"bicycles\",\"vehicles\"],\"dependencyVersion\":2,\"configs\":[[\"bicycles\",\"bicycles-standard\",\"asset:roads\",10,{\"schemaVersion\":2,\"element\":\"bicycles\",\"serviceId\":\"bicycles-standard\",\"parameters\":{\"precision\":10},\"settings\":{\"kind\":\"generic\",\"name\":\"非机动车流生成\",\"constraints\":{\"type\":\"FeatureCollection\",\"features\":[]},\"density\":1,\"seed\":42}}],[\"vehicles\",\"vehicles-standard\",\"asset:roads\",10,{\"schemaVersion\":2,\"element\":\"vehicles\",\"serviceId\":\"vehicles-standard\",\"parameters\":{\"precision\":10},\"settings\":{\"kind\":\"generic\",\"name\":\"机动车流生成\",\"constraints\":{\"type\":\"FeatureCollection\",\"features\":[]},\"density\":1,\"seed\":42}}]],\"conflict\":\"未检测\",\"quality\":\"未评估\",\"reports\":{}}",
+    "url": "/datasets/dataset-6-v1-sample.zip",
+    "filename": "dataset-6-v1-sample.zip",
+    "bytes": 1125,
+    "sha256": "9c3d4845ec4d81c44f546e4ba65725e840ec68396f512d7484ac53ff6e15a34c",
+    "files": [
+      {
+        "element": "vehicles",
+        "filename": "vehicles.geojson",
+        "format": "GeoJSON",
+        "bytes": 575,
+        "features": 1
+      },
+      {
+        "element": "bicycles",
+        "filename": "bicycles.geojson",
+        "format": "GeoJSON",
+        "bytes": 581,
+        "features": 1
+      }
+    ]
+  }
+]
